@@ -3,8 +3,8 @@
 1.  Откройте в текстовом редакторе файл **win_scr.bat** для Windows или **unix_scr.sh** для Linux.
     
 2.  Измените значения переменных:
-		-  `TRIK_DIR`-- путь к папке, куда установлена TRIK Studio 
-		-  `PROJECT_PATH` -- путь к файлу проекта (*.qrs*) студии
+	- `TRIK_DIR`-- путь к папке, куда установлена TRIK Studio 
+	- `PROJECT_PATH` -- путь к файлу проекта (*.qrs*) студии
 		
 ![](https://lh3.googleusercontent.com/ATEDZlJLc6_npGYUmtb7nLhwsN85miXczrJ52WU4KqlzDXU-24t2d5uS07X5OJnyWFTCcgBolym1XqeJMQOgFvmuZ_wf2gPsxzghexvU_Vrc4khn-QSLvf0xZ3lbu5WyTIvk3ks5)
 
@@ -23,17 +23,16 @@
 ```
 4. В зависимости от вашей операционной системы отредактируйте этот файл:
 	- Для Linux необходимо подставить свой путь к файлу **unix_scr.sh** вместо указанного в коде.
-	Например: 
-	`"cmd": ["/home/admin/Desktop/unix_scr.sh", "$file"],`
+Например: `"cmd":["/home/admin/Desktop/unix_scr.sh", "$file"],`
 	- Для Windows необходимо подставить свой путь к файлу **win_scr.bat** вместо указанного в коде.
 	Например: 
 	`"cmd": ["D:\\Bob\\win_scr.bat", "$file"],`
 	
 ![enter image description here](https://i.ibb.co/t2xhJyp/Ud1l-Jb-TU-7k.jpg)
 
-6.  Cохраните этот текстовый файл в предлагаемой директории (*<папка с системными файлами>\Sublime Text 3\Packages\User*) под именем **TRIK.sublime-build**.
+5.  Cохраните этот текстовый файл в предлагаемой директории (*<папка с системными файлами>\Sublime Text 3\Packages\User*) под именем **TRIK.sublime-build**.
     
-7.  Откройте ваш исходный javascript код в Sublime Text. Для его запуска достаточно нажать *Tools->Build* или соответствующую комбинацию клавиш (Ctrl+B).
+6.  Откройте ваш исходный javascript код в Sublime Text. Для его запуска достаточно нажать *Tools->Build* или соответствующую комбинацию клавиш (Ctrl+B).
 
 ### Для VSCode:
 
@@ -66,7 +65,7 @@
 }
 ```
 
-8. В зависимости от вашей операционной системы отредактируйте **tasks.json**:
+6. В зависимости от вашей операционной системы отредактируйте **tasks.json**:
 	- Для Linux необходимо в строке соответствующей полю `"command"`  указать путь к отредактированному **unix_scr.sh** и через пробел указать файл вашего исходного кода. Данный файл должен находится в папке которую мы открыли с помощью VSCode.
 	Например:
 	`"command":  "/home/admin/Desktop/unix_scr.sh myScript.js"`
